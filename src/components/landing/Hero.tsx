@@ -84,7 +84,7 @@ export function Hero() {
               
               <p className="text-base font-extrabold text-white leading-tight"><span className="text-[11px] font-bold uppercase tracking-wide text-white/90 leading-none">
                 Prize Pool:
-              </span> ₹3 Lakh+</p>
+              </span> ₹1 Lakh+</p>
             </div>
           </motion.a>
 
@@ -130,7 +130,7 @@ export function Hero() {
             className="flex items-center gap-2 rounded-2xl bg-gradient-to-br from-amber-400 to-yellow-500 pl-3 pr-4 py-2.5 shadow-lg shadow-amber-200/60"
           >
             <Trophy className="w-4 h-4 text-white" />
-            <span className="text-sm font-extrabold text-white">₹3 Lakh+ Prize Pool</span>
+            <span className="text-sm font-extrabold text-white">₹1 Lakh+ Prize Pool</span>
           </a>
           {/* <a
             href="#awards"
@@ -172,7 +172,7 @@ export function Hero() {
           transition={{ duration: 0.7, delay: 0.1 }}
           className="mx-auto mt-6 inline-flex items-center justify-center gap-3 rounded-full bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-lg sm:text-base"
         >
-          🎉 ₹3 Lakh+ Prize Pool | Win cash awards, trophies and national recognition
+          🎉 ₹1 Lakh+ Prize Pool | Win cash awards, trophies and national recognition
         </motion.div>
 
         
