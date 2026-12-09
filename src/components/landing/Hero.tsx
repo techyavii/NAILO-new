@@ -31,8 +31,8 @@ export function Hero() {
 
     { src: "/images/banner3.jpeg", alt: "University of Essex Entrance" },
     { src: "/images/banner2.jpeg", alt: "University of Essex Building" },
-    { src: "/images/Sr_awardbanner.png", alt: "Sr. Awards"},
-    { src: "/images/Jr_awardbanner.png", alt: "Jr. Awards"},
+    // { src: "/images/Sr_awardbanner.png", alt: "Sr. Awards"},
+    // { src: "/images/Jr_awardbanner.png", alt: "Jr. Awards"},
     { src: "/images/NEPbanner.png", alt: "NEP Allignment"},
     { src: "/images/banner4.jpeg", alt: "Aerial view of University of Essex" },
   ];
