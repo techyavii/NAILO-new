@@ -162,7 +162,7 @@ export function Hero() {
             Olympiad
           </span>
           <span className="block text-5xl sm:text-6xl mt-4">
-            NAILO 2026 - 2027
+            NAILO 2027
           </span>
         </motion.h1>
 
