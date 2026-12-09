@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "What are the rewards?",
-    a: "A ₹3,00,000+ grand prize pool for the national topper, plus Gold, Silver and Bronze medals, digital certificates and national recognition through the NAILO Wall of Fame.",
+    a: "A ₹1,00,000+ grand prize pool for the national topper, plus Gold, Silver and Bronze medals, digital certificates and national recognition through the NAILO Wall of Fame.",
   },
   {
     q: "How do students register?",
