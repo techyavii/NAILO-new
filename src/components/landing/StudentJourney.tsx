@@ -51,11 +51,11 @@ const steps = [
     title: "School-wise Result Analysis",
     desc: "Schools receive comprehensive performance reports and analytics.",
   },
-  {
-    icon: PartyPopper,
-    title: "Awards & Recognition",
-    desc: "Winners receive prizes, medals, certificates and national recognition.",
-  },
+  // {
+  //   icon: PartyPopper,
+  //   title: "Awards & Recognition",
+  //   desc: "Winners receive prizes, medals, certificates and national recognition.",
+  // },
 ];
 
 const colors = [

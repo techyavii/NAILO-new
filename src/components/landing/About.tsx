@@ -26,9 +26,9 @@ const story = [
 ];
 
 const stats = [
-  { label: "Schools targeted", value: 2000, suffix: "+" },
-  { label: "Cities reached", value: 250, suffix: "+" },
-  { label: "Students inspired", value: 1000000, suffix: "+" },
+  { label: "Schools targeted", value: 800, suffix: "+" },
+  { label: "States reached", value: 12, suffix: "+" },
+  { label: "Students inspired", value: 100000, suffix: "+" },
   // { label: "AI literacy modules", value: 24, suffix: "" },
 ];
 

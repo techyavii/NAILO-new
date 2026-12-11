@@ -35,11 +35,11 @@ export function Awards() {
     prize: "₹11,000",
     awards: "Bronze Medal",
   },
-  {
-    rank: "Rank 4-10",
-    prize: "—",
-    awards: "Medal & Appreciation Certificate",
-  },
+  // {
+  //   rank: "Rank 4-10",
+  //   prize: "—",
+  //   awards: "Medal & Appreciation Certificate",
+  // },
   {
     rank: "Top 10%",
     prize: "—",
@@ -62,11 +62,11 @@ export function Awards() {
     prize: "₹11,000",
     awards: "Bronze Medal",
   },
-  {
-    rank: "Rank 4-10",
-    prize: "—",
-    awards: "Medal & Appreciation Certificate",
-  },
+  // {
+  //   rank: "Rank 4-10",
+  //   prize: "—",
+  //   awards: "Medal & Appreciation Certificate",
+  // },
   {
     rank: "Top 10%",
     prize: "—",

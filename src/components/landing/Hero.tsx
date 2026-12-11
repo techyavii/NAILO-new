@@ -41,105 +41,92 @@ export function Hero() {
       id="home"
       className="relative overflow-hidden bg-[linear-gradient(180deg,#fcfeff_0%,#f7fbff_100%)] px-5 py-16 lg:px-8 lg:py-20"
     >
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 0.15 }}
-        className="mx-auto -mt-10 mb-12 flex max-w-fit items-center gap-4 rounded-2xl border border-amber-300 bg-gradient-to-r from-amber-50 via-orange-50 to-blue-50 px-6 py-3 shadow-xl shadow-amber-200/40 backdrop-blur-md"
-      >
-        <div className="text-left">
-          <p className="text-xs font-semibold uppercase tracking-[0.15em] text-blue-600">
-            Academic Collaborator
-          </p>
-        </div>
+    {/* Academic Collaborator + Prize Pool */}
+<div className="relative mx-auto flex w-full max-w-5xl flex-wrap items-center justify-center gap-6 px-5 sm:gap-8 lg:gap-10">
 
-        <div className="h-10 w-px bg-gradient-to-b from-transparent via-slate-300 to-transparent" />
+  {/* Academic Collaborator */}
+  <motion.div
+    initial={{ opacity: 0, y: 20 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 0.7, delay: 0.15 }}
+    className="relative z-10 -mt-10 mb-12 flex w-fit max-w-full items-center gap-4 rounded-2xl border border-amber-300 bg-gradient-to-r from-amber-50 via-orange-50 to-blue-50 px-5 py-3 shadow-xl shadow-amber-200/40 backdrop-blur-md sm:px-6"
+  >
+    <div className="text-left">
+      <p className="whitespace-nowrap text-xs font-semibold uppercase tracking-[0.15em] text-blue-600">
+        Academic Collaborator
+      </p>
+    </div>
 
-        <img
-          src="/goldsmiths-logo.png"
-          alt="Goldsmiths University of London"
-          className="h-18 w-auto object-contain transition-transform duration-300 hover:scale-105 sm:h-"
-        />
-      </motion.div>
+    <div className="h-10 w-px shrink-0 bg-gradient-to-b from-transparent via-slate-300 to-transparent" />
 
-      <div className="relative mx-auto max-w-5xl px-5 lg:px-8 text-center">
-        {/* Top Badge + floating highlight buttons on either side */}
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="relative flex justify-center mb-6"
-        >
-          {/* Floating: Prize Pool */}
-          <motion.a
-            href="#awards"
-            animate={{ y: [0, -10, 0] }}
-            transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-            className="hidden lg:flex absolute left-76 top-1/2 -translate-y-1/2 -translate-x-[calc(100%+1rem)] xl:-translate-x-[calc(100%+3rem)] z-20 items-center gap-3 rounded-2xl bg-gradient-to-br from-amber-400 to-yellow-500 pl-4 pr-5 py-3 shadow-xl shadow-amber-200/60 hover:scale-105 transition-transform"
-          >
-            <div className="w-10 h-10 rounded-xl bg-white/25 grid place-items-center flex-shrink-0">
-              <Trophy className="w-5 h-5 text-white" />
-            </div>
-            <div className="text-left">
-              
-              <p className="text-base font-extrabold text-white leading-tight"><span className="text-[11px] font-bold uppercase tracking-wide text-white/90 leading-none">
-                Prize Pool:
-              </span> ₹1 Lakh+</p>
-            </div>
-          </motion.a>
+    <img
+      src="/goldsmiths-logo.png"
+      alt="Goldsmiths University of London"
+      className="h-14 w-auto shrink-0 object-contain transition-transform duration-300 hover:scale-105 sm:h-16"
+    />
+  </motion.div>
 
-          {/* Top Badge */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 shadow-sm"
-          >
-            <Sparkles className="w-4 h-4" />
-            🇮🇳 India's First National AI Literacy Olympiad
-          </motion.div>
+  {/* Desktop Prize Pool */}
+  <motion.a
+    href="#awards"
+    animate={{ y: [0, -10, 0] }}
+    transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+    className="relative z-10 mb-12 hidden shrink-0 items-center gap-3 rounded-2xl bg-gradient-to-br from-amber-400 to-yellow-500 py-3 pl-4 pr-5 shadow-xl shadow-amber-200/60 transition-transform hover:scale-105 lg:flex"
+  >
+    <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/25">
+      <Trophy className="h-5 w-5 text-white" />
+    </div>
 
-          {/* Floating: AI Conclave */}
-          {/* <motion.a
-            href="#awards"
-            animate={{ y: [0, -10, 0] }}
-            transition={{ duration: 3, repeat: Infinity, ease: "easeInOut", delay: 1.2 }}
-            className="hidden lg:flex absolute right-75 top-1/2 -translate-y-1/2 translate-x-[calc(100%+1rem)] xl:translate-x-[calc(100%+3rem)] z-20 items-center gap-3 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 pl-4 pr-5 py-3 shadow-xl shadow-blue-200/60 hover:scale-105 transition-transform"
-          >
-            <div className="w-10 h-10 rounded-xl bg-white/20 grid place-items-center flex-shrink-0">
-              <GraduationCap className="w-5 h-5 text-white" />
-            </div>
-            <div className="text-left">
-              <p className="text-[11px] font-bold uppercase tracking-wide text-white/90 leading-none">
-                Winners Get To
-              </p>
-              <p className="text-base font-extrabold text-white leading-tight mt-1">Attend AI Conclave</p>
-            </div>
-          </motion.a> */}
-        </motion.div>
+    <div className="text-left">
+      <p className="text-[11px] font-bold uppercase leading-none tracking-wide text-white/90">
+        Prize Pool
+      </p>
+      <p className="mt-1 text-base font-extrabold leading-tight text-white">
+        ₹1 Lakh+
+      </p>
+    </div>
+  </motion.a>
 
-        {/* Mobile-only versions of the floating highlights (stacked, since absolute positioning is hidden below lg) */}
-        <motion.div
-          initial={{ opacity: 0, y: 15 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.15 }}
-          className="flex lg:hidden justify-center gap-3 mb-6 flex-wrap"
-        >
-          <a
-            href="#awards"
-            className="flex items-center gap-2 rounded-2xl bg-gradient-to-br from-amber-400 to-yellow-500 pl-3 pr-4 py-2.5 shadow-lg shadow-amber-200/60"
-          >
-            <Trophy className="w-4 h-4 text-white" />
-            <span className="text-sm font-extrabold text-white">₹1 Lakh+ Prize Pool</span>
-          </a>
-          {/* <a
-            href="#awards"
-            className="flex items-center gap-2 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 pl-3 pr-4 py-2.5 shadow-lg shadow-blue-200/60"
-          >
-            <GraduationCap className="w-4 h-4 text-white" />
-            <span className="text-sm font-extrabold text-white">Attend AI Conclave</span>
-          </a> */}
-        </motion.div>
+</div>
+
+{/* Main Hero Content */}
+<div className="relative mx-auto max-w-5xl px-5 text-center lg:px-8">
+
+  {/* Top Badge */}
+  <motion.div
+    initial={{ opacity: 0, y: 10 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 0.5 }}
+    className="relative mb-6 flex justify-center"
+  >
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6 }}
+      className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 shadow-sm"
+    >
+      <Sparkles className="h-4 w-4" />
+      🇮🇳 India's First National AI Literacy Olympiad
+    </motion.div>
+  </motion.div>
+
+  {/* Mobile Prize Pool */}
+  <motion.div
+    initial={{ opacity: 0, y: 15 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 0.6, delay: 0.15 }}
+    className="mb-6 flex flex-wrap justify-center gap-3 lg:hidden"
+  >
+    <a
+      href="#awards"
+      className="flex items-center gap-2 rounded-2xl bg-gradient-to-br from-amber-400 to-yellow-500 py-2.5 pl-3 pr-4 shadow-lg shadow-amber-200/60"
+    >
+      <Trophy className="h-4 w-4 text-white" />
+      <span className="text-sm font-extrabold text-white">
+        ₹1 Lakh+ Prize Pool
+      </span>
+    </a>
+  </motion.div>
 
         <motion.div
           initial={{ opacity: 0, y: 10 }}

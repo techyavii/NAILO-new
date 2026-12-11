@@ -39,7 +39,7 @@ const items = [
   {
     icon: Award,
     title: "Awards & Recognition",
-    desc: "Verified digital certificates, medals and a grand cash pool prize of  ₹ 3,00,000+ .",
+    desc: "Verified digital certificates, medals and a grand cash pool prize of  ₹ 1,00,000+",
   },
 ];
 
